@@ -1,0 +1,44 @@
+{
+  "ips": {
+    "185.220.101.1": {
+      "classification": "Malicious",
+      "threat": "Tor Exit Node",
+      "severity": "High",
+      "recommendation": "Block the IP and investigate related network activity."
+    },
+    "203.0.113.50": {
+      "classification": "Suspicious",
+      "threat": "Repeated Failed Login Source",
+      "severity": "Medium",
+      "recommendation": "Review authentication logs and monitor the source IP."
+    }
+  },
+  "domains": {
+    "secure-account-login.example": {
+      "classification": "Malicious",
+      "threat": "Phishing Domain",
+      "severity": "Critical",
+      "recommendation": "Block the domain and investigate users who accessed it."
+    },
+    "update-service.example": {
+      "classification": "Suspicious",
+      "threat": "Potential Malware Distribution",
+      "severity": "High",
+      "recommendation": "Block the domain and inspect related endpoint activity."
+    }
+  },
+  "hashes": {
+    "44d88612fea8a8f36de82e1278abb02f": {
+      "classification": "Malicious",
+      "threat": "Known Test Malware Hash",
+      "severity": "Critical",
+      "recommendation": "Quarantine the file and begin incident-response procedures."
+    },
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": {
+      "classification": "Benign",
+      "threat": "Known Empty File Hash",
+      "severity": "Informational",
+      "recommendation": "No immediate action is required."
+    }
+  }
+}
